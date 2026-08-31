@@ -1,3 +1,5 @@
+// use display method of the abstract class in every following case
+
 import java.util.*;
 public class Main {
     public static void main(String[] args) {
